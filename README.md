@@ -38,4 +38,4 @@
 
 ---
 
-<p align="center"><i>"We are 138, we are 138" — Misfits</i></p>
+<p align="center"><i>"Every thought you produce, anything you say, any action you do, it bears your signature." — Thich Nhat Hanh</i></p>
