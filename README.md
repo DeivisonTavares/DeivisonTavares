@@ -11,12 +11,6 @@
   I speak English and Portuguese, and I'm learning basic Libras (Brazilian Sign Language).
 </p>
 
-<h2 align="center">Contributions</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DeivisonTavares&theme=react-dark&hide_border=true" alt="activity graph" />
-</p>
-
 <h2 align="center">Tech Stack</h2>
 
 <table align="center">
