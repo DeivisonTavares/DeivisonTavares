@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/DeivisonTavares">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi!+I'm+Deivison+Tavares" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=40&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+Deivison+Tavares" alt="Typing SVG" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
   I speak English and Portuguese, and I'm learning basic Libras (Brazilian Sign Language).
 </p>
 
-<h3 align="center">Currently</h3>
+<h2 align="center">Currently</h2>
 
 <p align="center">
   🌿 Developing the GETA phytotherapy platform at CESUPA<br/>
@@ -19,12 +19,12 @@
   🐧 Digging deeper into Linux and software engineering practices
 </p>
 
-<h3 align="center">Tech Stack</h3>
+<h2 align="center">Tech Stack</h2>
 
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=js,ts,java,py,c,html,css" /></td>
-    <td align="center"><b>Frameworks</b><br/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,flask,express,flutter" /></td>
+    <td align="center"><b>Frameworks</b><br/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,flask,flutter" /></td>
     <td align="center"><b>Databases</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,sqlite" /></td>
     <td align="center"><b>OS</b><br/><br/><img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows" /></td>
   </tr>
@@ -32,11 +32,11 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=git,gitlab,github,vscode,androidstudio,eclipse,kubernetes" /></td>
+    <td align="center"><b>Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=git,gitlab,github,vscode,androidstudio,eclipse,docker,kubernetes" /></td>
   </tr>
 </table>
 
-<h3 align="center">Contact</h3>
+<h2 align="center">Contact</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deivison-ryan-brito-tavares-34380a312/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
