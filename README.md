@@ -16,7 +16,7 @@
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=js,ts,java,py,c,html,css" /></td>
-    <td align="center"><b>Frameworks</b><br/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,flask,flutter" /></td>
+    <td align="center"><b>Frameworks</b><br/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,flask,flutter,graphql" /></td>
     <td align="center"><b>Databases</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,sqlite" /></td>
     <td align="center"><b>OS</b><br/><br/><img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows" /></td>
   </tr>
