@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Final-year Computer Science student with a strong interest in software engineering and a soft spot for everything Linux.<br/>
+  Computer Scientist with a strong interest in software engineering and a soft spot for everything Linux.<br/>
   Right now I'm building a phytotherapy website for <b>GETA (CESUPA)</b>, turning herbal medicine research into something people can actually use online.<br/><br/>
   Outside of code: rock music, coffee and a weak spot for animals.<br/>
   I speak English and Portuguese, and I'm learning basic Libras (Brazilian Sign Language).
